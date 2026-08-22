@@ -11,9 +11,9 @@ Adaptive Traffic Signal Simulation — a Python-based simulation for adaptive tr
 ## Quick Start
 
 1. Clone:
-```bash
 python3 -m venv .venv
 source .venv/bin/activate   # on Windows use: .venv\Scripts\activate
 pip install -r requirements.txt
 git clone https://github.com/afnan-46/Adaptive_Traffic_Signal_Simulation.git
 cd Adaptive_Traffic_Signal_Simulation
+python run_simulation.py --config configs/default.yaml
