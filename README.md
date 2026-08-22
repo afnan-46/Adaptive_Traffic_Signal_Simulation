@@ -17,7 +17,3 @@ source .venv/bin/activate   # on Windows use: .venv\Scripts\activate
 pip install -r requirements.txt
 git clone https://github.com/afnan-46/Adaptive_Traffic_Signal_Simulation.git
 cd Adaptive_Traffic_Signal_Simulation
-<img width="1355" height="925" alt="image" src="https://github.com/user-attachments/assets/b17bb4a0-9279-41a4-b869-84e461054eba" />
-<img width="1363" height="933" alt="image" src="https://github.com/user-attachments/assets/7b846ce7-2ce6-43ec-88e8-6ce4799507cc" />
-# Adaptive_Traffic_Signal_Simulation
-A Real world Solution for traffic control using this project
