@@ -36,6 +36,5 @@ pip install -r requirements.txt
 python run_simulation.py --config configs/default.yaml
 ```
 
-Notes
-- If your entry point is a different file (e.g., `main.py` or `simulation.py`), replace `run_simulation.py` above.
-- Add `docs/screenshot.png` or GIF files to your `docs/` folder and update the image links if needed.
+
+
